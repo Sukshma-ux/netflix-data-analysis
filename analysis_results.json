@@ -1,0 +1,60 @@
+{
+  "stats": {
+    "total_records": 2000,
+    "clean_records": 2000,
+    "removed_rows": 0,
+    "movies": 1324,
+    "tv_shows": 676,
+    "countries": 15,
+    "languages": 12,
+    "year_min": 1990,
+    "year_max": 2025,
+    "avg_rating": 3.04,
+    "median_rating": 3.1,
+    "avg_popularity": 49.03,
+    "total_revenue_M": 4981.18,
+    "avg_revenue": 2490587.89
+  },
+  "top_countries": {
+    "Brazil": 153,
+    "Turkey": 150,
+    "Japan": 140,
+    "Australia": 139,
+    "Germany": 139,
+    "France": 136,
+    "South Korea": 134,
+    "Italy": 134,
+    "Canada": 133,
+    "Mexico": 132
+  },
+  "plan_revenue_M": {
+    "Premium": 1345.82,
+    "Standard": 1254.3,
+    "Mobile": 1223.82,
+    "Basic": 1157.24
+  },
+  "top_languages": {
+    "Hindi": 194,
+    "Korean": 178,
+    "French": 177,
+    "Spanish": 174,
+    "Portuguese": 173,
+    "Kannada": 168,
+    "Turkish": 166,
+    "German": 161,
+    "Japanese": 160,
+    "Telugu": 151
+  },
+  "avg_rating_country": {
+    "Australia": 3.27,
+    "India": 3.24,
+    "Brazil": 3.15,
+    "United Kingdom": 3.13,
+    "Japan": 3.11,
+    "France": 3.05,
+    "Nigeria": 3.02,
+    "Canada": 3.02,
+    "Italy": 3.0,
+    "Spain": 2.99
+  }
+}
